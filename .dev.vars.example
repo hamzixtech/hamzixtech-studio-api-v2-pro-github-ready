@@ -1,0 +1,2 @@
+# Local testing ke liye copy karke .dev.vars banayen. Asal key kabhi commit na karen.
+STUDIO_API_KEY=change-me-long-random-key

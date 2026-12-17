@@ -1,0 +1,13 @@
+{
+  "name": "hamzixtech-studio-api",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "HamzixTech Studio API v2 Pro \u2014 website AI tools, documents, voice and images on Cloudflare Workers AI (zero cost)",
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check src/index.js && node --check src/tools.js",
+    "dev": "npx wrangler dev",
+    "deploy": "npx wrangler deploy"
+  }
+}
